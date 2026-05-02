@@ -1,0 +1,17 @@
+{
+  "devices": {
+    "general": [
+      "wearable"
+    ]
+  },
+  "development" : {
+    "addedSysCaps" : [
+      "SystemCapability.Graphic.Graphic2D.ColorManager.Core"
+    ]
+  },
+  "production" : {
+    "addedSysCaps" : [
+      "SystemCapability.Graphic.Graphic2D.ColorManager.Core"
+    ]
+  }
+}
