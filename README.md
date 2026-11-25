@@ -2,7 +2,7 @@
 
 # How To Build Mission Task Switcher
 
-This project is a wearable watch application built for **HarmonyOS NEXT** wearable devices, developed using **ArkTS**. It acts as a compact typography and color-space tuning bench — a single scrollable screen that exercises font variation axes, glyph outline rendering, inline image error handling, and wide-gamut color-space management together as one believable wearable workflow.
+This project is a wearable watch application built for **HarmonyOS** wearable devices, developed using **ArkTS**. It acts as a compact typography and color-space tuning bench — a single scrollable screen that exercises font variation axes, glyph outline rendering, inline image error handling, and wide-gamut color-space management together as one believable wearable workflow.
 
 # Preview
 
